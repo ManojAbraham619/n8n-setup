@@ -1,0 +1,28 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d85c9cc7-2085-45cd-af59-d05f18bd3421",
+      "name": "When clicking ‘Execute workflow’"
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "276acbd4-8ab8-4603-ae26-ef4e684f9a17",
+  "meta": {
+    "instanceId": "09b0bf169643483f4fbf6551b4392ad4ea488799262b6411a9d8fa6d9ed1d9f1"
+  },
+  "id": "4v8spAYmCDtQQs1L",
+  "tags": []
+}
